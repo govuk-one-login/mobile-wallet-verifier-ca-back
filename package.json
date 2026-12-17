@@ -32,7 +32,7 @@
     "node": ">=22.0.0 <23.0.0"
   },
   "devDependencies": {
-    "@aws-crypto/sha256-js": "5.2.0",
+    "@aws-crypto/sha256-js": "6.0.0",
     "@aws-sdk/credential-provider-node": "3.972.101",
     "@cucumber/cucumber": "13.3.0",
     "@eslint/js": "9.39.2",
